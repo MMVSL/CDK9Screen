@@ -31,5 +31,5 @@ python run.py -in input.csv -out output.csv
 - An example input CSV file is included in the repository for testing purposes.
 
 ### Output
-- The run.py script will generate a CSV file containing an additional column named "Out_predictions" storing the predicted class.
+- The run.py script will generate a CSV file containing an additional column named `Out_predictions` storing the predicted class.
 - If a molecule is assigned to class 1, it is predicted to be active; conversely, class 0 corresponds to an "inactive" prediction.
