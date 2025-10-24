@@ -1,0 +1,9 @@
+Name,SMILES
+mol1,c1cc2c(cc1Cl)c3ncnn3c(=O)[nH]2
+mol2,c1ccc(cc1)c2csc3c2c(ncn3)N
+mol3,c1cc2c(cc1c3cc(no3)CO)cn[nH]2
+mol4,c1ccc(cc1)c2cc3c(nc2)NC(=O)C3
+mol5,C[NH+]1CCC(C(C1)O)c2c(cc(c3c2oc(cc3=O)c4ccccc4Cl)[O-])
+mol6,Cc1c(sc(n1)NC)c2ccnc(n2)Nc3cc(c(c(c3)OC)OC)OC
+mol7,CCNc1nc(c(s1)c2ccnc(n2)Nc3ccc(cc3)CNC(=O)C)C
+mol8,c1cc2c(c[nH]c2nc1)c3ccnc(n3)NC4CCCCC4[NH3+]
