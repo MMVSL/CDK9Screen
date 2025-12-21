@@ -4,6 +4,12 @@
 CDK9 Screen tool allows you to predict the potential inhibitory activity of small molecules against human CDK9. This repository provides necessary Python scripts to perform predictions using a predefined environment and dependencies.
 
 
+## Citation
+If you use CDK9Screen, please cite:
+
+Piazza, L.; Poles, C.; Bononi, G.; Granchi, C.; Di Stefano, M.; Poli, G.; Giordano, A.; Medugno, A.; Napolitano, G.M.; Tuccinardi, T.; Alfano, L. Machine Learning-Based Virtual Screening for the Identification of Novel CDK-9 Inhibitors. Biomolecules 2026, 16, 12. https://doi.org/10.3390/biom16010012
+
+
 ## Installation
 
 To set up the required environment, use the provided YAML file:
